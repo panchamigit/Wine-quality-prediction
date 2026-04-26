@@ -1,6 +1,8 @@
 import streamlit as st
 import numpy as np
 import pickle
+from sklearn.ensemble import GradientBoostingRegressor
+from sklearn.preprocessing import StandardScaler
 
 # --- Load model ---
 model = pickle.load(open("gb_wine_model.pkl", "rb"))
